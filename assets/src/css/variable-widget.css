@@ -1,0 +1,134 @@
+.variable-widget {
+    align-items: center;
+    background-color: white;
+    border: 0.2em solid var(--neutral-100);
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    padding: 2em;
+}
+
+.variable-widget .variable-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    width: 100%;
+}
+
+.variable-widget .variable-label {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: var(--neutral-800);
+}
+
+.variable-widget .variable-display {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 1em;
+    background-color: var(--purple-50);
+    border: 0.2em solid var(--purple-200);
+    border-radius: var(--border-radius);
+    min-width: 200px;
+    justify-content: center;
+}
+
+.variable-widget .variable-name {
+    font-weight: 600;
+    color: var(--purple-700);
+}
+
+.variable-widget .variable-value {
+    font-size: 2em;
+    font-weight: 600;
+    color: var(--purple-600);
+    min-width: 60px;
+    text-align: center;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.variable-widget .variable-value.value-changed {
+    transform: scale(1.2);
+    color: var(--green-600);
+}
+
+.variable-widget .variable-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    width: 100%;
+    max-width: 300px;
+}
+
+.variable-widget .input-group {
+    display: flex;
+    gap: 0.5em;
+    align-items: center;
+}
+
+.variable-widget .variable-input {
+    flex: 1;
+    padding: 0.75em;
+    border: 0.2em solid var(--neutral-200);
+    border-radius: var(--border-radius);
+    font-size: 1em;
+    text-align: center;
+}
+
+.variable-widget .variable-input:focus {
+    outline: none;
+    border-color: var(--purple-500);
+}
+
+.variable-widget .button-controls {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+}
+
+.variable-widget .button-set,
+.variable-widget .button-increase,
+.variable-widget .button-decrease {
+    padding: 0.75em 1.5em;
+    border: 0.2em solid var(--purple-500);
+    border-radius: var(--border-radius);
+    background-color: var(--purple-500);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.variable-widget .button-set:hover,
+.variable-widget .button-increase:hover,
+.variable-widget .button-decrease:hover {
+    background-color: var(--purple-600);
+    transform: translateY(-2px);
+}
+
+.variable-widget .button-set:active,
+.variable-widget .button-increase:active,
+.variable-widget .button-decrease:active {
+    transform: translateY(0);
+}
+
+.variable-widget .button-increase {
+    background-color: var(--green-500);
+    border-color: var(--green-500);
+}
+
+.variable-widget .button-increase:hover {
+    background-color: var(--green-600);
+}
+
+.variable-widget .button-decrease {
+    background-color: var(--red-500);
+    border-color: var(--red-500);
+}
+
+.variable-widget .button-decrease:hover {
+    background-color: var(--red-600);
+}
+

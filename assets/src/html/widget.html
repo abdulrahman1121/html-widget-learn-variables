@@ -5,7 +5,7 @@
   <!-- Metadata -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Page Title</title>
+  <title>Learning About Variables</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,14 +15,70 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="../css/widget-page.css">
+  <link rel="stylesheet" href="../css/variable-widget.css">
 </head>
 
 <body>
+  <div class="column column-md">
+    <section>
+      <div class="text">
+        <h1>What is a Variable?</h1>
+        <p>A <b>variable</b> is like a box that can hold a value. You can put a number in it, and you can change that number whenever you want!</p>
+      </div>
+      <button class="button-semantic button-primary button-continue">
+        <span class="button-text">Continue</span>
+        <svg class="button-icon" width="16" height="16" viewBox="0 0 16 16" fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 8L14.59 6.59L9 12.17V0H7V12.17L1.42 6.58L0 8L8 16L16 8Z" fill="white" />
+        </svg>
+      </button>
+    </section>
+    <section>
+      <div class="text">
+        <p>Let's say you have a variable called <b>score</b>. Right now, it has a value of 0.</p>
+        <p>Try changing the value using the buttons below!</p>
+      </div>
+      <div class="widget variable-widget">
+        <div class="variable-container">
+          <div class="variable-label">Variable: score</div>
+          <div class="variable-display">
+            <span class="variable-name">score =</span>
+            <span class="variable-value">0</span>
+          </div>
+          <div class="variable-controls">
+            <div class="input-group">
+              <input type="number" class="variable-input" value="0" placeholder="Enter a number">
+              <button class="button-set">Set Value</button>
+            </div>
+            <div class="button-controls">
+              <button class="button-increase">+ Increase</button>
+              <button class="button-decrease">- Decrease</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="button-semantic button-primary button-continue">
+        <span class="button-text">Continue</span>
+        <svg class="button-icon" width="16" height="16" viewBox="0 0 16 16" fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 8L14.59 6.59L9 12.17V0H7V12.17L1.42 6.58L0 8L8 16L16 8Z" fill="white" />
+        </svg>
+      </button>
+    </section>
+    <section>
+      <div class="text">
+        <h1>Great Job!</h1>
+        <p>You just learned how to <b>store</b> a value in a variable and <b>change</b> it! Variables are super useful in programming because they let you keep track of information that can change over time.</p>
+      </div>
+    </section>
+  </div>
   <script type="module">
     import { WidgetPage } from "../js/WidgetPage.js";
+    import { VariableWidget } from "../js/VariableWidget.js";
 
     document.addEventListener("DOMContentLoaded", () => {
       const widgetPage = new WidgetPage("widget-page-template", document.body);
+      widgetPage.registerWidget(".variable-widget", VariableWidget);
     });
   </script>
 </body>
